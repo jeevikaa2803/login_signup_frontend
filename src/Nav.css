@@ -1,0 +1,63 @@
+body{
+    position: absolute;
+    margin-top: 0px;
+    display: flex;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 30px;
+    height: 80px;
+    background-color: antiquewhite;
+    color: green;
+    background-color: wheat;
+    width: 1290px;
+    height: 100px;
+    border-radius: 20px;
+    position: relative;
+    margin-top: -200px;
+}
+nav ul{
+    list-style-type: none;
+    padding: 10px;
+}
+nav ul li {
+    display: flex;
+    padding: 10px;
+    gap: 100px;
+    color: green;
+}
+Link{
+    color: green;
+}
+form{
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+input[type="email"]{
+    border-radius: 5px;
+    padding: 10px;
+    border: brown;
+}
+input[type="password"]{
+    border-radius: 5px;
+    padding: 10px;
+    border: brown;
+}
+input[type="name"]{
+    border-radius: 5px;
+    padding: 10px;
+    border: brown;
+}
+h1{
+    text-align: center;
+}
+
+button{
+    border-radius: 10px;
+    font-family: cursive;
+    border-color: blue;
+    box-shadow: 10px 10px 10px gray;
+}
