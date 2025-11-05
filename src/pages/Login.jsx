@@ -17,7 +17,7 @@ function Login ({setLogin}){
                toast.error("please enter valied data",{position:'top-center'})
           }
         else{
-          axios.post('http://localhost:5000/api/login',{
+          axios.post('https://backend-login-beige.vercel.app/login',{
             email,password
         })
         .then((res)=>{console.log(res)
